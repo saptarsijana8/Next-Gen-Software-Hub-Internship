@@ -1,0 +1,16 @@
+query_movie,rank,recommended_title,movie_id,similarity_score,genres,shared_terms
+The Dark Knight,1,Batman Begins,272,0.5329,"Action, Crime, Drama","christophernolan, batman, davidsgoyer, dccomic, christianbale, basedoncomicbook"
+The Dark Knight,2,The Dark Knight Rises,49026,0.464,"Action, Drama","christophernolan, davidsgoyer, dccomic, batman, christianbale, knight"
+The Dark Knight,3,Dunkirk,374720,0.3491,"Action, Drama, History, War","christophernolan, action, drama"
+The Dark Knight,4,Following,11660,0.348,"Crime, Mystery, Thriller","christophernolan, crime"
+The Dark Knight,5,Tenet,577922,0.3314,"Action, Adventure, Sci-Fi","christophernolan, fight, action"
+Inception,1,Following,11660,0.5711,"Crime, Mystery, Thriller","christophernolan, thief"
+Inception,2,Dunkirk,374720,0.5441,"Action, Drama, History, War","christophernolan, action"
+Inception,3,Interstellar,157336,0.5247,"Adventure, Drama, Sci-Fi","christophernolan, team, sci, fi, adventure"
+Inception,4,Tenet,577922,0.5177,"Action, Adventure, Sci-Fi","christophernolan, sci, fi, adventure, action"
+Inception,5,Memento,77,0.4692,"Mystery, Thriller",christophernolan
+Toy Story,1,Toy Story 4,301528,0.6161,"Animation, Adventure, Comedy","toy, timallen, tomhanks, new, animation, story"
+Toy Story,2,Toy Story 3,10193,0.5697,"Animation, Adventure, Comedy","toy, timallen, tomhanks, animation, story, adventure"
+Toy Story,3,Toy Story 2,863,0.4714,"Animation, Adventure, Comedy","toy, dog, animation, story, adventure, comedy"
+Toy Story,4,Small Soldiers,11551,0.4627,"Action, Adventure, Comedy","toy, figure, adventure, comedy"
+Toy Story,5,Hot Wheels,854281,0.3463,"Action, Adventure, Sci-Fi","toy, adventure"

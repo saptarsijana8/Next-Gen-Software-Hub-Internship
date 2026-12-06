@@ -1,0 +1,21 @@
+{
+  "dataset_path": "processed_movies.csv",
+  "raw_rows": 21215,
+  "raw_columns": [
+    "movie_id",
+    "title",
+    "poster",
+    "keywords"
+  ],
+  "missing_values_before": {
+    "movie_id": 0,
+    "title": 0,
+    "poster": 0,
+    "keywords": 116
+  },
+  "duplicate_titles_before": 0,
+  "cleaned_rows": 21099,
+  "dropped_rows": 116,
+  "valid_posters": 20810,
+  "missing_posters": 289
+}

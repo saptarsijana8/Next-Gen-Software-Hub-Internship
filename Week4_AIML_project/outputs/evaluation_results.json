@@ -1,0 +1,286 @@
+{
+  "quantitative_metrics": {
+    "evaluated_movies": 500.0,
+    "precision_at_5": 0.8136,
+    "mean_similarity_at_5": 0.2961,
+    "precision_at_10": 0.8078,
+    "mean_similarity_at_10": 0.2663
+  },
+  "showcase_recommendations": {
+    "The Dark Knight": [
+      {
+        "rank": 1,
+        "movie_id": 272,
+        "title": "Batman Begins",
+        "poster": "https://image.tmdb.org/t/p/w500/8RW2runSEc34IwKN2D1aPcJd2UL.jpg",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ],
+        "similarity_score": 0.5329,
+        "shared_terms": [
+          "christophernolan",
+          "batman",
+          "davidsgoyer",
+          "dccomic",
+          "christianbale",
+          "basedoncomicbook"
+        ]
+      },
+      {
+        "rank": 2,
+        "movie_id": 49026,
+        "title": "The Dark Knight Rises",
+        "poster": "https://image.tmdb.org/t/p/w500/85cWkCVftiVs0BVey6pxX8uNmLt.jpg",
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "similarity_score": 0.464,
+        "shared_terms": [
+          "christophernolan",
+          "davidsgoyer",
+          "dccomic",
+          "batman",
+          "christianbale",
+          "knight"
+        ]
+      },
+      {
+        "rank": 3,
+        "movie_id": 374720,
+        "title": "Dunkirk",
+        "poster": "https://image.tmdb.org/t/p/w500/ebSnODDg9lbsMIaWg2uAbjn7TO5.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "History",
+          "War"
+        ],
+        "similarity_score": 0.3491,
+        "shared_terms": [
+          "christophernolan",
+          "action",
+          "drama"
+        ]
+      },
+      {
+        "rank": 4,
+        "movie_id": 11660,
+        "title": "Following",
+        "poster": "https://image.tmdb.org/t/p/w500/lK9LE5D67HNyPlhJcjKAgnRh0OO.jpg",
+        "genres": [
+          "Crime",
+          "Mystery",
+          "Thriller"
+        ],
+        "similarity_score": 0.348,
+        "shared_terms": [
+          "christophernolan",
+          "crime"
+        ]
+      },
+      {
+        "rank": 5,
+        "movie_id": 577922,
+        "title": "Tenet",
+        "poster": "https://image.tmdb.org/t/p/w500/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi"
+        ],
+        "similarity_score": 0.3314,
+        "shared_terms": [
+          "christophernolan",
+          "fight",
+          "action"
+        ]
+      }
+    ],
+    "Inception": [
+      {
+        "rank": 1,
+        "movie_id": 11660,
+        "title": "Following",
+        "poster": "https://image.tmdb.org/t/p/w500/lK9LE5D67HNyPlhJcjKAgnRh0OO.jpg",
+        "genres": [
+          "Crime",
+          "Mystery",
+          "Thriller"
+        ],
+        "similarity_score": 0.5711,
+        "shared_terms": [
+          "christophernolan",
+          "thief"
+        ]
+      },
+      {
+        "rank": 2,
+        "movie_id": 374720,
+        "title": "Dunkirk",
+        "poster": "https://image.tmdb.org/t/p/w500/ebSnODDg9lbsMIaWg2uAbjn7TO5.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "History",
+          "War"
+        ],
+        "similarity_score": 0.5441,
+        "shared_terms": [
+          "christophernolan",
+          "action"
+        ]
+      },
+      {
+        "rank": 3,
+        "movie_id": 157336,
+        "title": "Interstellar",
+        "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Sci-Fi"
+        ],
+        "similarity_score": 0.5247,
+        "shared_terms": [
+          "christophernolan",
+          "team",
+          "sci",
+          "fi",
+          "adventure"
+        ]
+      },
+      {
+        "rank": 4,
+        "movie_id": 577922,
+        "title": "Tenet",
+        "poster": "https://image.tmdb.org/t/p/w500/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi"
+        ],
+        "similarity_score": 0.5177,
+        "shared_terms": [
+          "christophernolan",
+          "sci",
+          "fi",
+          "adventure",
+          "action"
+        ]
+      },
+      {
+        "rank": 5,
+        "movie_id": 77,
+        "title": "Memento",
+        "poster": "https://image.tmdb.org/t/p/w500/yuNs09hvpHVU1cBTCAk9zxsL2oW.jpg",
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ],
+        "similarity_score": 0.4692,
+        "shared_terms": [
+          "christophernolan"
+        ]
+      }
+    ],
+    "Toy Story": [
+      {
+        "rank": 1,
+        "movie_id": 301528,
+        "title": "Toy Story 4",
+        "poster": "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ],
+        "similarity_score": 0.6161,
+        "shared_terms": [
+          "toy",
+          "timallen",
+          "tomhanks",
+          "new",
+          "animation",
+          "story"
+        ]
+      },
+      {
+        "rank": 2,
+        "movie_id": 10193,
+        "title": "Toy Story 3",
+        "poster": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ],
+        "similarity_score": 0.5697,
+        "shared_terms": [
+          "toy",
+          "timallen",
+          "tomhanks",
+          "animation",
+          "story",
+          "adventure"
+        ]
+      },
+      {
+        "rank": 3,
+        "movie_id": 863,
+        "title": "Toy Story 2",
+        "poster": "https://image.tmdb.org/t/p/w500/xVhEI1WCgNCCa5I86AqiwuZoog3.jpg",
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ],
+        "similarity_score": 0.4714,
+        "shared_terms": [
+          "toy",
+          "dog",
+          "animation",
+          "story",
+          "adventure",
+          "comedy"
+        ]
+      },
+      {
+        "rank": 4,
+        "movie_id": 11551,
+        "title": "Small Soldiers",
+        "poster": "https://image.tmdb.org/t/p/w500/2nuUjSzHsoYlRvTPmLo7m7gCQry.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ],
+        "similarity_score": 0.4627,
+        "shared_terms": [
+          "toy",
+          "figure",
+          "adventure",
+          "comedy"
+        ]
+      },
+      {
+        "rank": 5,
+        "movie_id": 854281,
+        "title": "Hot Wheels",
+        "poster": "https://image.tmdb.org/t/p/w500/taD7FK1NJjrirCgorYuFfvNW6WZ.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi"
+        ],
+        "similarity_score": 0.3463,
+        "shared_terms": [
+          "toy",
+          "adventure"
+        ]
+      }
+    ]
+  }
+}
